@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 30px; color: #222; }
+h1 { font-size: 24px; }
+h2 { font-size: 18px; margin-top: 25px; }
+a { color: #1a5276; }
+table { border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #999; padding: 6px 10px; }
+th { background: #eef2f7; }
+input, select { padding: 4px; }
+button { padding: 6px 14px; cursor: pointer; }
+.msg { color: #146c2e; }
+.err { color: #b02a1a; }
+.hint { background: #eef2f7; padding: 8px; margin: 10px 0; }
